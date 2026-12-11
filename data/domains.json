@@ -1,0 +1,10 @@
+[{"id":"cs","name":"Computer Science","desc":"Algorithms, systems and how computers work."},
+{"id":"web","name":"Web Development","desc":"HTML, CSS, JavaScript and the modern web stack."},
+{"id":"ai","name":"Artificial Intelligence","desc":"Machine learning, deep learning and AI engineering."},
+{"id":"math","name":"Mathematics","desc":"Linear algebra, calculus, probability and statistics."},
+{"id":"neuro","name":"Neuroscience","desc":"How the brain learns, remembers and decides."},
+{"id":"psych","name":"Psychology","desc":"Behaviour, motivation and the mind."},
+{"id":"phil","name":"Philosophy","desc":"Logic, ethics and the big questions."},
+{"id":"sci","name":"Natural Science","desc":"Physics, chemistry and biology."},
+{"id":"biz","name":"Business and Entrepreneurship","desc":"Building products and companies."},
+{"id":"pd","name":"Personal Development","desc":"Habits, focus and lifelong learning."}]

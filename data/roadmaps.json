@@ -1,0 +1,4 @@
+[{"id":"rm-web","title":"Web Development","domain":"Web Development","steps":[
+{"t":"HTML","d":"Semantic structure, forms and accessibility."},{"t":"CSS","d":"Layout with flexbox and grid, typography."},{"t":"Responsive Design","d":"Mobile-first layouts and media queries."},
+{"t":"JavaScript","d":"Language core, DOM, async and fetch."},{"t":"Git and GitHub","d":"Commits, branches, pull requests, Pages."},{"t":"React","d":"Components, state and hooks."},
+{"t":"Backend Development","d":"APIs, auth and server basics."},{"t":"Databases","d":"SQL and NoSQL fundamentals."},{"t":"Deployment","d":"Hosting, CI and domains."},{"t":"Full-stack Projects","d":"Ship end-to-end apps."}]}]
