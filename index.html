@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#738A77"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="assets/images/icon.svg"><link rel="apple-touch-icon" href="assets/images/icon-192.png">
+<title>Learn with Anshu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono&family=Caveat:wght@600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head><body>
+<div class="app">
+<aside><div class="brand">Learn with Anshu<small>Explore. Understand. Build. Evolve.</small></div>
+<nav id="nav">
+<a href="#/" data-nav="home"><i data-lucide="home"></i>Home</a>
+<a href="#/hub" data-nav="hub"><i data-lucide="layers"></i>Learning Hub</a>
+<a href="#/resources" data-nav="resources"><i data-lucide="library"></i>Resources</a>
+<a href="#/roadmaps" data-nav="roadmaps"><i data-lucide="route"></i>Roadmaps</a>
+<a href="#/notes" data-nav="notes"><i data-lucide="pen-line"></i>Notes</a>
+<a href="#/settings" data-nav="settings"><i data-lucide="settings"></i>Settings</a>
+</nav></aside>
+<main><form id="gs" class="gs"><input name="q" placeholder="Search resources, notes, roadmaps…" aria-label="Search"></form>
+<div id="view"></div></main></div>
+<button id="fab" class="fab" aria-label="Quick add">+</button>
+<dialog id="dlg"></dialog><div id="toast" hidden></div>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="assets/js/db.js"></script><script src="assets/js/app.js"></script>
+</body></html>
